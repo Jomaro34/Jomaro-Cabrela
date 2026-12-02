@@ -1,3 +1,4 @@
+
 /* Reset básico */
 * {
   box-sizing: border-box;
@@ -40,15 +41,15 @@ main .bio p {
 /* Featured / quadro */
 .featured {
   display: flex;
-  justify-content: center;  /* centraliza horizontalmente */
+  justify-content: center;
   margin: 30px auto;
-  padding: 0 15px;         /* margem mínima lateral em telemóveis */
+  padding: 0 15px;
 }
 
 .featured-container {
-  text-align: center;       /* centraliza o nome do quadro */
-  max-width: 400px;         /* limite desktop */
-  width: 100%;              /* permite responsividade */
+  text-align: center;
+  max-width: 400px;
+  width: 100%;
 }
 
 .featured img {
@@ -65,14 +66,15 @@ main .bio p {
   margin-top: 10px;
 }
 
-/* Galeria de cards */
+/* Galeria de cartões */
 .cards {
   display: grid;
-  grid-template-columns: repeat(4, 1fr); /* 4 colunas fixas no desktop */
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
   padding: 20px;
-  max-width: 1100px;
-  margin: auto;
+  max-width: 850px;
+  margin: 0 auto;
+  justify-content: center;
 }
 
 .card {
@@ -95,7 +97,8 @@ main .bio p {
 }
 
 .card h3,
-.card h4 {
+.card h4,
+.card h5 {
   margin: 10px 0 5px;
 }
 
@@ -118,22 +121,24 @@ footer .portrait {
   margin-bottom: 10px;
 }
 
-/* Responsividade */
+/* Tablets */
 @media (max-width: 900px) {
   .cards {
-    grid-template-columns: repeat(2, 1fr); /* tablets: 2 colunas */
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
+/* Telemóveis */
 @media (max-width: 600px) {
   .featured-container {
     max-width: 100%;
   }
 
   .cards {
-    grid-template-columns: 1fr; /* telemóveis: 1 coluna */
+    grid-template-columns: 1fr;
     gap: 15px;
     padding: 15px;
+    max-width: 400px;
   }
 
   .card {
@@ -141,4 +146,3 @@ footer .portrait {
     margin: 0 auto;
   }
 }
-
